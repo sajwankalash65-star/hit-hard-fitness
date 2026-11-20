@@ -1,0 +1,85 @@
+/* HIT HARD FITNESS - admin dashboard (black & red) */
+:root {
+  --bg: #050505; --bg-2: #101010; --card: #151515;
+  --red: #E50914; --red-2: #B80F18;
+  --text: #FFFFFF; --gray: #BDBDBD; --border: #292929;
+  --glow: 0 0 22px rgba(229, 9, 20, 0.45);
+  --head: 'Oswald', sans-serif; --body: 'Poppins', sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: var(--body); color: var(--text); line-height: 1.6; min-height: 100vh;
+  background: radial-gradient(circle at 85% -10%, rgba(229,9,20,0.18), transparent 45%), var(--bg);
+}
+a { color: inherit; text-decoration: none; }
+.wrap { width: min(1280px, 94%); margin-inline: auto; }
+[hidden] { display: none !important; }
+
+/* Top bar */
+.top { position: sticky; top: 0; z-index: 10; background: rgba(5,5,5,0.92); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(229,9,20,0.35); }
+.top-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 0; flex-wrap: wrap; }
+.brand { display: inline-flex; align-items: center; gap: 12px; }
+.brand-icon { width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center; background: linear-gradient(135deg, var(--red), var(--red-2)); box-shadow: var(--glow); }
+.brand-text { font-family: var(--head); font-size: 1.25rem; letter-spacing: 2px; }
+.brand-text b { color: var(--red); }
+.brand-text small { font-family: var(--body); font-size: 0.7rem; letter-spacing: 1px; margin-left: 6px; padding: 2px 8px; border: 1px solid var(--red); border-radius: 20px; color: var(--gray); }
+.actions { display: flex; gap: 10px; flex-wrap: wrap; }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 50px; font: 600 0.85rem var(--body); cursor: pointer; border: 1px solid transparent; transition: transform .25s, box-shadow .25s, background .25s; color: var(--text); }
+.btn:hover { transform: translateY(-2px); }
+.btn-red { background: linear-gradient(135deg, var(--red), var(--red-2)); box-shadow: var(--glow); }
+.btn-red:hover { box-shadow: 0 0 34px rgba(229,9,20,0.75); }
+.btn-ghost { background: transparent; border-color: var(--border); }
+.btn-ghost:hover { border-color: var(--red); box-shadow: var(--glow); }
+.btn:disabled { opacity: .4; cursor: not-allowed; transform: none; box-shadow: none; }
+
+/* Title + stats */
+.title { font-family: var(--head); font-size: clamp(1.8rem, 4vw, 2.6rem); margin: 30px 0 18px; }
+.title span { color: var(--red); }
+.title::after { content: ''; display: block; width: 80px; height: 4px; margin-top: 10px; border-radius: 4px; background: linear-gradient(90deg, var(--red), var(--red-2)); box-shadow: 0 0 14px rgba(229,9,20,.6); }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin-bottom: 22px; }
+.stat { display: flex; align-items: center; gap: 16px; padding: 18px 20px; border-radius: 16px; background: linear-gradient(145deg, rgba(28,28,28,.8), rgba(15,15,15,.65)); border: 1px solid rgba(229,9,20,.25); }
+.stat i { width: 48px; height: 48px; border-radius: 12px; display: grid; place-items: center; font-size: 1.2rem; background: linear-gradient(135deg, var(--red), var(--red-2)); }
+.stat strong { display: block; font-family: var(--head); font-size: 1.9rem; line-height: 1.1; }
+.stat span { color: var(--gray); font-size: .8rem; }
+.stat-warn { border-color: var(--red); box-shadow: var(--glow); }
+
+/* Filters */
+.toolbar { display: flex; gap: 14px; align-items: flex-end; flex-wrap: wrap; padding: 18px; border-radius: 16px; background: var(--card); border: 1px solid var(--border); margin-bottom: 18px; }
+.field { display: flex; flex-direction: column; gap: 4px; min-width: 150px; }
+.field.grow { flex: 1 1 260px; }
+.field label { font-size: .75rem; color: var(--gray); }
+.field input, .field select { padding: 10px 14px; border-radius: 10px; border: 1px solid var(--border); background: #0b0b0b; color: var(--text); font: 0.9rem var(--body); outline: none; color-scheme: dark; }
+.field input:focus, .field select:focus { border-color: var(--red); box-shadow: 0 0 0 3px rgba(229,9,20,.2); }
+.field select option { background: #101010; }
+.error { padding: 12px 16px; border-radius: 10px; background: rgba(229,9,20,.15); border: 1px solid var(--red); margin-bottom: 14px; }
+
+/* Table */
+.table-wrap { overflow-x: auto; border-radius: 16px; border: 1px solid rgba(229,9,20,.25); background: var(--card); }
+table { width: 100%; border-collapse: collapse; min-width: 980px; }
+th { position: sticky; top: 0; background: linear-gradient(135deg, var(--red), var(--red-2)); font-family: var(--head); letter-spacing: 1px; font-weight: 600; font-size: .9rem; text-align: left; padding: 14px 14px; white-space: nowrap; }
+td { padding: 12px 14px; border-bottom: 1px solid var(--border); font-size: .88rem; vertical-align: top; }
+tbody tr:hover { background: rgba(229,9,20,.07); }
+td.nowrap { white-space: nowrap; }
+td.center { text-align: center; }
+.msg { max-width: 320px; color: var(--gray); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; cursor: pointer; white-space: pre-wrap; word-break: break-word; }
+.msg.open { display: block; -webkit-line-clamp: unset; color: var(--text); }
+.tag { display: inline-block; padding: 2px 10px; border-radius: 20px; font-size: .75rem; border: 1px solid rgba(229,9,20,.5); background: rgba(229,9,20,.12); }
+.tag.pending { border-style: dashed; }
+td a { color: var(--text); }
+td a:hover { color: var(--red); }
+.empty { padding: 40px; text-align: center; color: var(--gray); }
+
+/* Pager */
+.pager { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 16px; color: var(--gray); font-size: .88rem; }
+.pager-btns { display: flex; align-items: center; gap: 12px; }
+.hint { margin: 14px 0 40px; color: var(--gray); font-size: .78rem; }
+
+@media (max-width: 640px) {
+  .actions .btn span { display: none; }
+  .actions .btn { padding: 10px 14px; }
+  .toolbar { padding: 14px; }
+  .field { min-width: 100%; }
+  .toolbar .clear { width: 100%; justify-content: center; }
+}

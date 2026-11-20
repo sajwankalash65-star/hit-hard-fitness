@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin | HIT HARD FITNESS Leads</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+
+  <header class="top">
+    <div class="wrap top-inner">
+      <a href="/admin/" class="brand">
+        <span class="brand-icon"><i class="fa-solid fa-dumbbell"></i></span>
+        <span class="brand-text">HIT HARD <b>FITNESS</b> <small>Admin</small></span>
+      </a>
+      <div class="actions">
+        <a class="btn btn-ghost" href="/" target="_blank" rel="noopener"><i class="fa-solid fa-globe"></i> <span>View Website</span></a>
+        <button class="btn btn-ghost" id="refreshBtn" type="button"><i class="fa-solid fa-rotate"></i> <span>Refresh</span></button>
+        <a class="btn btn-red" href="/admin/api/download"><i class="fa-solid fa-file-excel"></i> <span>Download Excel</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1 class="title">Customer <span>Enquiries</span></h1>
+
+    <section class="stats">
+      <div class="stat"><i class="fa-solid fa-users"></i><div><strong id="statTotal">0</strong><span>Total Enquiries</span></div></div>
+      <div class="stat"><i class="fa-solid fa-calendar-day"></i><div><strong id="statToday">0</strong><span>Today</span></div></div>
+      <div class="stat"><i class="fa-solid fa-chart-line"></i><div><strong id="statWeek">0</strong><span>Last 7 Days</span></div></div>
+      <div class="stat stat-warn" id="statPendingCard" hidden><i class="fa-solid fa-hourglass-half"></i><div><strong id="statPending">0</strong><span>Waiting to sync to Excel</span></div></div>
+    </section>
+
+    <section class="toolbar">
+      <div class="field grow">
+        <label for="search">Search</label>
+        <input type="search" id="search" placeholder="Name, mobile, email, service or message" autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="service">Service</label>
+        <select id="service"><option value="">All services</option></select>
+      </div>
+      <div class="field">
+        <label for="from">From date</label>
+        <input type="date" id="from">
+      </div>
+      <div class="field">
+        <label for="to">To date</label>
+        <input type="date" id="to">
+      </div>
+      <button class="btn btn-ghost clear" id="clearBtn" type="button"><i class="fa-solid fa-xmark"></i> Clear</button>
+    </section>
+
+    <p class="error" id="error" role="alert" hidden></p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>S.No</th><th>Full Name</th><th>Mobile</th><th>Email</th><th>Age</th>
+            <th>Service</th><th>Message</th><th>Date</th><th>Time</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <p class="empty" id="empty" hidden>No enquiries found.</p>
+    </div>
+
+    <div class="pager">
+      <span id="count">Loading…</span>
+      <div class="pager-btns">
+        <button class="btn btn-ghost" id="prevBtn" type="button"><i class="fa-solid fa-chevron-left"></i> Prev</button>
+        <span id="pageInfo">Page 1 of 1</span>
+        <button class="btn btn-ghost" id="nextBtn" type="button">Next <i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </div>
+    <p class="hint">Tip: click a message to expand it. This page refreshes automatically every 30 seconds.</p>
+  </main>
+
+  <script src="/admin/admin.js"></script>
+</body>
+</html>
