@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create account | Campus Connect</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+  <main class="auth">
+    <aside class="auth-side">
+      <h1>Join your campus network.</h1>
+      <p>Create your student profile in a minute and start sharing notes and connecting with classmates.</p>
+      <ul class="perks">
+        <li><i class="fa-solid fa-book-open"></i>Notes from students across your college</li>
+        <li><i class="fa-solid fa-comments"></i>Chat with friends and study groups</li>
+        <li><i class="fa-solid fa-store"></i>Books and stationery at student prices</li>
+      </ul>
+    </aside>
+    <div class="auth-box">
+      <form class="auth-form" id="registerForm" novalidate>
+        <h2>Create your account</h2>
+        <p class="sub">Student registration</p>
+        <div class="field"><label>Full name</label><input type="text" name="name" placeholder="Aarav Sharma" data-rule="required"><div class="err"></div></div>
+        <div class="field"><label>College name</label><input type="text" name="college" placeholder="Your college" data-rule="required"><div class="err"></div></div>
+        <div class="row2">
+          <div class="field"><label>Course</label><input type="text" name="course" placeholder="B.Tech CSE" data-rule="required"><div class="err"></div></div>
+          <div class="field"><label>Semester</label><select name="semester"><option>1</option><option>2</option><option>3</option><option>4</option><option selected>5</option><option>6</option><option>7</option><option>8</option></select><div class="err"></div></div>
+        </div>
+        <div class="field"><label>College email</label><input type="email" name="email" placeholder="you@college.edu" data-rule="required email"><div class="err"></div></div>
+        <div class="field"><label>Password</label><input type="password" name="password" placeholder="At least 6 characters" data-rule="required min6"><button type="button" class="eye" aria-label="Show password"><i class="fa-regular fa-eye"></i></button><div class="meter"><i></i></div><div class="err"></div></div>
+        <div class="field"><label>Confirm password</label><input type="password" name="confirm" placeholder="Repeat password" data-rule="required match:password"><div class="err"></div></div>
+        <div class="check"><input type="checkbox" data-rule="required"><span>I agree to the community guidelines.</span><div class="err"></div></div>
+        <button class="btn btn-primary" type="submit">Create account</button>
+        <p class="alt">Already registered? <a href="login.html">Log in</a></p>
+      </form>
+    </div>
+  </main>
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

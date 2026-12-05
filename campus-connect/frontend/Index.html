@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Connect | Study, share, chat and shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- The navbar and footer are added automatically by js/main.js -->
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div>
+          <h1>Welcome back, Aarav. Your whole semester, in one place.</h1>
+          <p>Track assignments, find the best notes, chat with your batch and pick up your lab essentials without leaving the page.</p>
+          <div class="hero-btns">
+            <a class="btn btn-primary" href="notes.html" style="background:#fff;color:var(--navy);box-shadow:none"><i class="fa-solid fa-book-open"></i> Browse notes</a>
+            <a class="btn btn-ghost" href="assignments.html"><i class="fa-solid fa-plus"></i> New assignment</a>
+          </div>
+        </div>
+        <aside class="today">
+          <h3><i class="fa-solid fa-calendar-day"></i>&nbsp; Coming up for you</h3>
+          <div id="todayList"></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="quick">
+      <div class="container grid g6">
+        <a class="qcard" href="assignments.html"><i class="fa-solid fa-list-check"></i>Assignments</a>
+        <a class="qcard" href="notes.html"><i class="fa-solid fa-note-sticky"></i>Notes</a>
+        <a class="qcard" href="chat.html"><i class="fa-solid fa-comments"></i>Chat</a>
+        <a class="qcard" href="store.html"><i class="fa-solid fa-store"></i>Store</a>
+        <a class="qcard" href="community.html"><i class="fa-solid fa-user-group"></i>Community</a>
+        <a class="qcard" href="profile.html"><i class="fa-solid fa-user"></i>My profile</a>
+      </div>
+    </section>
+
+    <section>
+      <div class="container grid g2" style="align-items:start">
+        <div>
+          <div class="sec-head"><div><h2>College updates</h2><p>Latest from your campus</p></div></div>
+          <div class="list" id="announceList"></div>
+        </div>
+        <div>
+          <div class="sec-head"><div><h2>Upcoming assignments</h2><p>Stay ahead of deadlines</p></div><a class="link" href="assignments.html">View all</a></div>
+          <div class="list" id="assignList"></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="sec-head"><div><h2>Recently uploaded notes</h2><p>Shared by students in your college</p></div><a class="link" href="notes.html">See all notes</a></div>
+        <div class="grid g4" id="recentNotes"></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container grid g2" style="grid-template-columns:1fr 1.4fr;align-items:start">
+        <div>
+          <div class="sec-head"><div><h2>Popular study material</h2><p>Most downloaded this week</p></div></div>
+          <div class="list" id="popularNotes"></div>
+        </div>
+        <div>
+          <div class="sec-head"><div><h2>Featured products</h2><p>Student-friendly prices</p></div><a class="link" href="store.html">Open store</a></div>
+          <div class="grid g2" id="productList"></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="sec-head"><div><h2>From the community</h2><p>What students are talking about</p></div><a class="link" href="community.html">Go to community</a></div>
+        <div class="grid g3" id="postList"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

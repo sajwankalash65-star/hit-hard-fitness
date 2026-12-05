@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verify email | Campus Connect</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+  <main class="auth">
+    <aside class="auth-side">
+      <h1>One last step.</h1>
+      <p>Enter the 6-digit code we sent to your college email to activate your account.</p>
+      <ul class="perks">
+        <li><i class="fa-solid fa-book-open"></i>Notes from students across your college</li>
+        <li><i class="fa-solid fa-comments"></i>Chat with friends and study groups</li>
+        <li><i class="fa-solid fa-store"></i>Books and stationery at student prices</li>
+      </ul>
+    </aside>
+    <div class="auth-box">
+      <form class="auth-form" id="verifyForm" novalidate style="text-align:center">
+        <div class="big-ico" style="margin-inline:auto"><i class="fa-solid fa-envelope-circle-check"></i></div>
+        <h2>Verify your email</h2>
+        <p class="sub">Enter the 6-digit code from your inbox.</p>
+        <div class="codes">
+          <input maxlength="1" inputmode="numeric" aria-label="Digit 1"><input maxlength="1" inputmode="numeric" aria-label="Digit 2"><input maxlength="1" inputmode="numeric" aria-label="Digit 3"><input maxlength="1" inputmode="numeric" aria-label="Digit 4"><input maxlength="1" inputmode="numeric" aria-label="Digit 5"><input maxlength="1" inputmode="numeric" aria-label="Digit 6">
+        </div>
+        <div class="err" style="text-align:center;margin-bottom:8px"></div>
+        <button class="btn btn-primary" type="submit">Verify email</button>
+        <p class="alt"><button type="button" id="resend" class="inline-link" style="background:none">Resend code</button></p>
+      </form>
+    </div>
+  </main>
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

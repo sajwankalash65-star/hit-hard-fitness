@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in | Campus Connect</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+  <main class="auth">
+    <aside class="auth-side">
+      <h1>Good to see you again.</h1>
+      <p>Pick up your assignments, notes and conversations right where you left them.</p>
+      <ul class="perks">
+        <li><i class="fa-solid fa-book-open"></i>Notes from students across your college</li>
+        <li><i class="fa-solid fa-comments"></i>Chat with friends and study groups</li>
+        <li><i class="fa-solid fa-store"></i>Books and stationery at student prices</li>
+      </ul>
+    </aside>
+    <div class="auth-box">
+      <form class="auth-form" id="loginForm" novalidate>
+        <h2>Log in</h2>
+        <p class="sub">Use your college email to continue.</p>
+        <div class="tabs">
+          <button type="button" class="on" data-role="student"><i class="fa-solid fa-user-graduate"></i> Student</button>
+          <button type="button" data-role="admin"><i class="fa-solid fa-user-shield"></i> Admin</button>
+        </div>
+        <div class="field"><label>Email</label><input type="email" name="email" placeholder="you@college.edu" data-rule="required email"><div class="err"></div></div>
+        <div class="field"><label>Password</label><input type="password" name="password" placeholder="Your password" data-rule="required min6"><button type="button" class="eye" aria-label="Show password"><i class="fa-regular fa-eye"></i></button><div class="err"></div></div>
+        <div style="text-align:right;margin-bottom:8px"><a class="inline-link" href="forgot-password.html">Forgot password?</a></div>
+        <button class="btn btn-primary" type="submit">Log in</button>
+        <p class="alt">New here? <a href="register.html">Create a student account</a></p>
+      </form>
+    </div>
+  </main>
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
